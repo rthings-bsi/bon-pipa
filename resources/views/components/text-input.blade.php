@@ -1,0 +1,3 @@
+@props(['disabled' => false])
+
+<input {{ $disabled ? 'disabled' : '' }} {!! $attributes->merge(['class' => 'block w-full px-5 py-4 text-slate-700 bg-white/60 backdrop-blur-md border border-slate-200/40 rounded-3xl shadow-sm placeholder-slate-400 transition-all duration-500 ease-out focus:ring-6 focus:ring-rose-400/20 focus:border-rose-300 focus:bg-white/80 focus:shadow-2xl focus:shadow-rose-500/10 focus:scale-[1.02] hover:bg-white/70 hover:border-slate-300/50 hover:shadow-lg disabled:bg-slate-50/50 disabled:text-slate-400 disabled:cursor-not-allowed disabled:backdrop-blur-sm text-base font-light tracking-wide']) !!}>

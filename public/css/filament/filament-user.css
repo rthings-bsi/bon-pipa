@@ -1,0 +1,33 @@
+/* Ubah warna background utama panel */
+body {
+    background-color: #f4f0ff !important;
+}
+
+/* Ubah warna teks utama */
+.filament-main {
+    color: #3b0764 !important;
+}
+
+/* Custom style untuk tombol utama */
+.filament-button, .filament-btn {
+    background-color: #7c3aed !important;
+    color: #fff !important;
+    border-radius: 8px !important;
+    font-weight: bold !important;
+    transition: background 0.2s;
+}
+.filament-button:hover, .filament-btn:hover {
+    background-color: #5b21b6 !important;
+}
+
+/* Custom style untuk sidebar */
+.filament-sidebar {
+    background: #ede9fe !important;
+    border-right: 1px solid #c4b5fd !important;
+}
+
+/* Custom style untuk header */
+.filament-header {
+    background: #a78bfa !important;
+    color: #fff !important;
+}
